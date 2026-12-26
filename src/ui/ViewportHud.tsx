@@ -46,7 +46,7 @@ export function ViewportHud() {
         })}
       </div>
 
-      <div className="hud bottom-right">拖拽旋转 · 滚轮缩放 · 右键平移</div>
+      <div className="hud bottom-right">拖拽旋转 · 双指/滚轮缩放 · 双指横滑或右键平移 · 双击复位</div>
       <div className="hud top-left">头模：Infinite 3D Head Scan · Lee Perry-Smith（CC BY 3.0）</div>
     </>
   );

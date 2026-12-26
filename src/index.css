@@ -30,6 +30,7 @@ body,
 
 body {
   margin: 0;
+  overscroll-behavior: none;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font);
@@ -780,6 +781,7 @@ table.diff td {
 .viewport canvas {
   display: block;
   outline: none;
+  touch-action: none;
 }
 
 .loading-overlay {

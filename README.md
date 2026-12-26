@@ -38,6 +38,11 @@ npm run preview    # 预览生产构建
 - 每个参数带解剖学定义与传统相学对应标注（悬停/展开可由参数名旁的信息查看，定义见 `src/params/schema.ts`）。
 - 左栏顶部提供 4 个结构预设（如幼态 / 中性 / 锐利 / 长脸等）一键载入，可在此基础上微调。
 
+### 视口操作（触控板 / 鼠标）
+- 拖拽：旋转；双指轻扫（或鼠标滚轮）：平滑缩放；捏合：缩放
+- 双指横滑 / Shift + 双指轻扫 / 右键拖动：平移
+- 双击视口：回到当前相机预设
+
 ### 2. 外观与气质层（左栏下）
 - **肤色**：预设 + 自定义底色、日晒 `tan`、血色 `rosy`、光泽 `gloss`、肤质 `texture`。
 - **妆容**：腮红、唇色与唇妆强度、眼影、眉色浓度、修容强度（全部在屏幕空间按五官位置遮罩叠加）。
@@ -84,4 +89,4 @@ npm run preview    # 预览生产构建
 
 文件位于 `public/models/head/`，含许可原文 `LeePerrySmith_License.txt`。模型与贴图仅用于本演示，请保留署名。
 
-`tools/shot.mjs` 为开发期无头截图脚本（使用本机 Chrome + puppeteer-core），不参与构建。
+`tools/shot.mjs`、`tools/verify-trackpad.mjs` 为开发期无头截图 / 触控板交互验证脚本（使用本机 Chrome + puppeteer-core），不参与构建。

@@ -9,7 +9,10 @@ import { Head } from './Head';
 import { Hair } from './Hair';
 import { Anatomy } from './Anatomy';
 import { Rulers } from './Rulers';
+import { TrackpadControls } from './TrackpadControls';
 import { useStore } from '../state/store';
+
+const IS_COARSE = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
 
 function Env() {
   const gl = useThree((s) => s.gl);
@@ -67,11 +70,14 @@ export function Scene() {
           target={[0, 1.45, 0]}
           enableDamping
           dampingFactor={0.09}
+          rotateSpeed={0.75}
+          enableZoom={IS_COARSE}
           minDistance={4.5}
           maxDistance={30}
           minPolarAngle={0.35}
           maxPolarAngle={2.0}
         />
+        <TrackpadControls />
         <CameraRig />
       </Canvas>
       <LoadingOverlay />
