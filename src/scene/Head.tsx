@@ -5,13 +5,14 @@ import { useStore } from '../state/store';
 import { deformPositions } from '../model/deform';
 import { applyLookToSkin, createSkinMaterial } from './skinMaterial';
 
-const HEAD_URL = '/models/head/LeePerrySmith.glb';
+const BASE = import.meta.env.BASE_URL;
+const HEAD_URL = `${BASE}models/head/LeePerrySmith.glb`;
 
 export function Head() {
   const gltf = useGLTF(HEAD_URL);
   const textures = useTexture({
-    map: '/models/head/Map-COL.jpg',
-    normalMap: '/models/head/Infinite-Level_02_Tangent_SmoothUV.jpg',
+    map: `${BASE}models/head/Map-COL.jpg`,
+    normalMap: `${BASE}models/head/Infinite-Level_02_Tangent_SmoothUV.jpg`,
   });
   const params = useStore((s) => s.params);
   const look = useStore((s) => s.look);
